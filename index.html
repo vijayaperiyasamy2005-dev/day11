@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day-12</title>
+    <style>
+        /* selector:pseudo-class{
+            property:value
+        } */
+        /* hover */
+        /* selector:pseudo-class{
+            property:value
+        } */
+         /* destop*/
+         @media screen and (min-width:900px){
+         body{
+            font-size: 20px;
+            color: brown;
+         }
+         }
+         /* table*/
+         @media screen and(max-width:800px){
+            body{
+                font-size:16px;
+                color: rgb(156, 132, 95);
+            }
+         }
+         /* mobile*/
+         @media screen and(min-width:850px){
+            body{
+                font-size: medium;
+                color:blueviolet;
+            }
+         }      
+         button{
+            color:aqua;
+            background-color: beige;
+            border: none;
+            border-radius: 0cap;
+            font-size: 15px;
+            cursor:pointer;
+            width: 150px;
+            height: 100px;
+         }
+         button:hover{
+            background-color: brown;
+            color: black
+            transform:scale(1.3);
+         }
+         button:active{
+            background-color: rgb(145, 4, 4);
+         }
+         button::before{
+            content:"click";
+            font-style: normal;
+         }
+         button::after{
+            color:  rgb(128, 26, 82);
+         }
+
+         .input{
+            background-color: rgb(107, 101, 94);
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+         }
+         .input:focus{
+            border:6px dashed rgb(5, 5, 4);
+         }
+         a{
+            color:rgb(0, 0, 0);
+            text-decoration: none;
+         }
+         a:visited{
+            color: brown;
+         }
+         .para1{
+            font-size: 20px;
+         }
+
+         .para2{
+            font-size: 2em;
+         }
+         .box{
+            font-size: 1.5rem;
+         }
+
+    </style>
+</head>
+<body>
+    <!--pseudo class and elements-->
+    <input type="text" class="input">
+    <button>click</button>
+    <p class="para1">Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque quaerat nemo asperiores a,
+         consequatur, nobis officia adipisci laboriosam id voluptate iste veniam, quas nam Aperiam recusandae tempora iure maxime omnis!</p>
+    <p class="para2">Lorem ipsum dolor sit amet consectetur adipisicing elit.<br>
+         Consequatur sunt fugiat delectus veniam sapiente quas laborum, neque, quidem nulla tempora, cupiditate modi sint ut autem aliquam reiciendis alias explicabo iusto</p>
+         <div class="box">
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae reprehenderit rerum voluptates beatae nam,
+             nostrum dolorem neque voluptatum fugiat assumenda Ullam laboriosam tenetur nisi accusamus a accusantium voluptas est nequ</p>
+         </div>
+    <a href="https://www.google.com/">google</a>   
+</body>
+</html>

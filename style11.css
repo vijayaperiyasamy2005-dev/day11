@@ -1,0 +1,46 @@
+
+      nav{
+        background-color: orchid;
+        padding: 10px;
+        display: flex;
+        justify-content: space-between;
+      }
+      ul{
+        list-style: none;
+        margin: 0;
+        padding:0%;
+        display:flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      nav ul li{
+        margin-top:20px;
+      }
+      nav ul li a{
+        color: white;
+        text-decoration:none;
+        font-size: medium;
+      }
+      nav ul li :hover{
+        color: aqua;
+      }
+      /*image section*/
+      .profile-img{
+        width:200px;
+        height:200px;
+        border-radius: 50px;
+        margin-right: 20px;
+      }
+      /* profile information*/
+      .profile-info h1{
+        color: #333;
+         }
+     .skills ul{
+           list-style-type: disc;
+           padding-left: 20px;
+         }
+      .hobbies ul{
+           list-style-type: disc;
+           padding-left: 20px;
+         }
+
