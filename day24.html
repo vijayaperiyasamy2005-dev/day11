@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>      
+    <h2 id="head">welcome</h2>
+    <button onclick="changetext()">click</button>
+    <br>
+    <div id="box">color box</div>
+    <button onclick="changecolor()">click</button>
+    <br>
+    <div id="card">Hover Me!</div>
+    <button onclick="changestyle()">click</button>
+    <br>
+    <button onclick="countclick()">Click Me!</button>
+    <p id="count">3</p>
+    <script>
+    // function changetext    
+        function changetext(){
+            document.getElementById("head").innerText="Hello Students!."
+        }
+
+    //  function changecolor()
+             document.getElementById("box").style.background="yellow";
+            document.getElementById("box").style.color="red";
+    //  function  change style on hover  
+        let element=document.getElementById("card");
+
+        element.addEventListener("mouseover",function(){
+            element.style.backgroundColor="green";
+        });
+        element.addEventListener("mouseout",function(){
+            element.style.color="white";
+        });
+    //  function count click
+        let count=3;
+        function countclick(){
+            count++;
+            document.getElementById("count").innerText=count;
+        }
+        
+    </script>
+</body>
+</html>

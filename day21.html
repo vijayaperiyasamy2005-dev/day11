@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    let arr=[2,3,4,5]
+console.log(arr)
+console.log(typeof (arr))
+
+const person={
+    name:"saranya",
+    age:"21",
+    city:"chennai",
+
+}
+//dot notation
+//object.key=value
+console.log(person.name)
+
+//bracket .gender)
+person.age=30
+
+//update
+console.log(person.age)
+//notation
+console.log(person["age"]);
+//delete
+delete person.city
+console.log(person)
+
+//add
+person.gender="female"
+console.log(person)
+/delete
+delete person.city
+console.log(person)
+
+//loop in object
+for(let key in person){
+    console.log(key+":"+''+person[key])
+}
+
+//method
+
+const student={
+    name:"ragu",
+    subject:["maths","physics"],
+    mark:{
+        maths:67,
+        physics:87
+    },
+    msg :function (){
+        console.log('hello your mark is'+student.maths)
+    }
+};
+student.msg()
+
+// object utility methods
+console.log(Object.keys(student));
+console.log(Object.values(student));
+console.log(Object.entries(student));
+
+1.// create and access
+let book={
+    title:"harry potter",
+    author:"j.k.rawling",
+    page:"250",
+    price:"500",
+}
+// notation or bracket notation
+console.log(book.title);
+console.log(book["author"]);
+console.log(book.page);
+console.log(book["price"]);
+
+
+2.//add and update
+let user={
+    name:"janani",
+    age:"18",
+}
+console.log(user.name);
+// bracket notation
+    user.age="21",
+    user.email="viji@107",
+// update and add
+//user.email="viji@107",
+console.log(user.email);
+console.log(user.age);
+
+
+3.//loop through
+let students={
+    subject:["maths","english","chemistry"],
+    marks:{
+        maths:80,
+        english:85,
+        chemistry:80,
+    },
+    msg:function(){
+        console.log('your mark is'+students.marks)
+    }
+ };
+ students.msg();
+console.log(students.marks.chemistry);
+console.log(students.marks.english);
+
+
+4.//method example
+let calculator={
+    add:function(a,b){
+        return(a+b);
+    },
+    
+    sub:function(a,b){
+         return(a-b);
+    },
+    
+};
+console.log("addtion:",calculator.add(10,15));
+console.log("subtraction:",calculator.sub(25,10));
+
+5.// create employee
+let employee={
+    name:"ramya",
+    salary:"30000",
+
+details: function(){
+     console.log("name:",employee.name);
+     console.log("salary:",employee.salary);
+
+},
+};
+employee.details();
+
+
+
+6.//object.key()/object values()
+const mobile={
+    brand:"oppo",
+    price:"25000",
+    name:"oppoA16e",
+
+    msg:function(){
+        console.log("name:",mobile.name);
+        console.log("price:",mobile.price);
+    },
+};
+mobile.msg()
+console.log("object:",name,keys(mobile));
+ console.log("object:",price,values(mobile));
+
+
+ 7.//
+ let std={
+    name:"kavi",
+    mark:{
+        maths:80,
+        science:90
+    },
+    msg: function(){
+        console.log("mark.science:",this.science);
+    },
+ };
+ std. msg()
+ console.log("object:",mark.science,values(std));
+
+
+//<--!destructruing-->
+const colors=['green','blue','red']
+let [color1,color2,color3]=colors
+let[,a,]=colors
+
+console.log(color1,'c1')
+console.log(a,'a')
+
+const stud={
+name:'arun',
+age:'23',
+}
+let{name,age}=student
+console.log(username);
+
+
+
+
+
+
+
+
+
+</script>
+<body>
+    
+</body>
+</html>

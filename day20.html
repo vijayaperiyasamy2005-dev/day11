@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+
+    //create on array [3,6,9,12,15]
+    let num=[3,6,9,12,15]
+    let result=num.filter((x)=x>6)
+                  .map((y)=y*4)
+    console.log("result:",result);
+
+    // reduce
+    let arr=[4,6]
+    let sum=arr.reduce((acc,element)=>acc+element)
+    console.log("sum:",sum);
+
+
+    let avg=sum/arr.length
+    console.log("avg:",avg);
+
+    let product=arr.reduce((product,n)=>product*n)
+    console.log("product:",product);
+
+    let fruit=["apple","orange","banana"]
+    console.log("indexOf:",fruit.indexOf("apple"))
+
+    console.log("includes:",fruit.includes("banana"))
+    console.log("includes:",fruit.includes("cherry"))
+    if(!fruit.includes("cherry")){
+        fruit.push("cherry")
+    }
+
+    //slice
+    let arr1=[5,10,15,20,25]
+    const sliced=arr1.slice(1,4)
+    const sliced1=arr1.slice(0,1)
+    console.log("sliced:",slice);
+    console.log("sliced1:",slice);
+
+    //splice
+    let arr2=[20,45,67,76]
+    arr2.splice=(2,0,90)
+    console.log("arr2:",arr2)
+    
+
+
+
+
+
+</script>
+<body>
+    
+</body>
+</html>
